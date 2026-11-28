@@ -1,19 +1,19 @@
 {
-    "version": "0.61.0",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_windows_amd64.zip",
+            "url": "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_windows_amd64.zip",
             "bin": [
                 "ironflow.exe"
             ],
-            "hash": "5fd0c88349c8a1bef0df68fbe54ceb21956371ae535ff8b94d05fc809d19510b"
+            "hash": "e0f13e31d47afe6680d76268842aa290d86e03d48ffd713a8e56684674dc74eb"
         },
         "arm64": {
-            "url": "https://github.com/sahina/ironflow-releases/releases/download/v0.61.0/ironflow_0.61.0_windows_arm64.zip",
+            "url": "https://github.com/sahina/ironflow-releases/releases/download/v1.0.0/ironflow_1.0.0_windows_arm64.zip",
             "bin": [
                 "ironflow.exe"
             ],
-            "hash": "091e67288dfca75f5d0e76f739b498c4ae35b8fef6a371fc1acf17dad4e35379"
+            "hash": "b49ec17ab414d05fa0e2b576716a84abd636471e47d8e0c30015e83a9cbf0c93"
         }
     },
     "homepage": "https://ironflow.run",
