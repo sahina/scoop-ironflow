@@ -1,12 +1,12 @@
 {
-    "version": "0.30.0",
+    "version": "0.31.0",
     "description": "Ironflow Desktop — GUI client for Ironflow.",
     "homepage": "https://ironflow.run",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sahina/ironflow-desktop-releases/releases/download/v0.30.0/Ironflow-Desktop-0.30.0-x64.zip",
-            "hash": "0f8817141fd116bb625907b79c4f9f74d0a07bc4e60104a174ee8e49f4755465"
+            "url": "https://github.com/sahina/ironflow-desktop-releases/releases/download/v0.31.0/Ironflow-Desktop-0.31.0-x64.zip",
+            "hash": "9d180be20c5b795efcf5ebe22e54f88a34b1c12ace87eb85d354f1ad39dc7d3c"
         }
     },
     "shortcuts": [
